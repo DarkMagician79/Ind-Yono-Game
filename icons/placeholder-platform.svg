@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Icon not shown: identity not confirmed">
+  <!-- Neutral placeholder (D-046). Deliberately generic: no lettering, no brand colours, no reference to any app. -->
+  <rect x="2" y="2" width="188" height="188" rx="40" fill="#10271E" stroke="#6A9C84" stroke-width="4" stroke-dasharray="10 8"/>
+  <g fill="none" stroke="#A5B9AF" stroke-width="8" stroke-linejoin="round">
+    <rect x="52" y="52" width="36" height="36" rx="8"/>
+    <rect x="104" y="52" width="36" height="36" rx="8"/>
+    <rect x="52" y="104" width="36" height="36" rx="8"/>
+    <rect x="104" y="104" width="36" height="36" rx="8"/>
+  </g>
+</svg>

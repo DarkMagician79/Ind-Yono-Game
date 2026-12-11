@@ -1,0 +1,40 @@
+# IndYonoGame crawler policy. Tokens follow each operator's official documentation (checked 2026-12-11).
+# robots.txt is a crawling preference, not access control: non-public content is protected separately.
+
+# Search engines and AI-powered search discovery: allowed
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+User-agent: meta-webindexer
+Allow: /
+Disallow: /search/
+
+# User-initiated fetches (a person asked an assistant to open a page): allowed.
+# Note: per their operators, ChatGPT-User and Perplexity-User may not apply robots.txt to user-initiated fetches.
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+Allow: /
+Disallow: /search/
+
+# AI-training crawlers and training opt-out control tokens: disallowed.
+# Google-Extended and Applebot-Extended are control tokens, not crawlers; disallowing them does not affect Google or
+# Apple Search. CCBot builds the open Common Crawl archive (reused by others for training). meta-externalagent covers
+# training and product indexing. Bytespider: no official documentation found (unverified).
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /search/
+
+Sitemap: https://indyonogame.com/sitemap-index.xml

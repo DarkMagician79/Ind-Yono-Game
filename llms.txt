@@ -1,0 +1,98 @@
+# IndYonoGame
+
+> IndYonoGame is an independent directory (English; Hindi pages in preparation) of Android apps sold under "Yono"-style names in India. For each app it records the observed identity: official website address, page title, icon and, where observed on the official site, the Android package name and version, with observation dates. It is not affiliated with any listed app, and not with SBI YONO (State Bank of India's banking app). Facts that could not be observed are marked "Not confirmed". Some platform pages carry a Download button that is a referral link; the destinations are not verified by IndYonoGame and are not presented as official sites.
+
+## Directory
+
+- [All Yono Games List (A–Z)](https://indyonogame.com/all-yono-games/): All 60 Yono-family apps from A to Z, with category and identity status. Filter by name, other name or category. Not a ranking.
+- [Arcade-branded Yono apps](https://indyonogame.com/category/arcade/): 2 Yono-family apps whose name or icon is arcade-branded, with identity status for each. The brand name does not limit what an app contains.
+- [Bingo-branded Yono apps](https://indyonogame.com/category/bingo/): 1 Yono-family apps whose name or icon is bingo-branded, with identity status for each. The brand name does not limit what an app contains.
+- [Compare app identities](https://indyonogame.com/compare/): Put two look-alike Yono-family apps side by side and see which observed identity facts differ.
+- [Frequently asked questions](https://indyonogame.com/faq/): Answers to questions people search about Yono-family apps, limited to what IndYonoGame has observed.
+- [Multi-game Yono apps](https://indyonogame.com/category/multi-game/): 11 Yono-family apps whose name or icon is multi-game-branded, with identity status for each. The brand name does not limit what an app contains.
+- [New Yono games added to the directory](https://indyonogame.com/new-yono-games/): Yono-family apps in the order they were added to the directory, plus the newest Android builds observed. No invented launch dates.
+- [Rummy-branded Yono apps](https://indyonogame.com/category/rummy/): 25 Yono-family apps whose name or icon is rummy-branded, with identity status for each. The brand name does not limit what an app contains.
+- [Slots-branded Yono apps](https://indyonogame.com/category/slots/): 21 Yono-family apps whose name or icon is slots-branded, with identity status for each. The brand name does not limit what an app contains.
+- [Yono game categories](https://indyonogame.com/category/): Browse Yono-family apps by branding category: rummy, slots, multi-game, bingo and arcade, with identity status for each app.
+- [Yono game updates](https://indyonogame.com/updates/): Dated change log of the IndYonoGame directory: new records, identity conflicts, icon checks and corrections.
+- [Yono Games: the app identity directory](https://indyonogame.com/): Identity directory of 60 Yono-family Android apps: observed official sites, Android packages, other names and what is not confirmed. Not SBI YONO.
+
+## Guides
+
+- [Explainers and guides](https://indyonogame.com/guides/): Short, sourced explainers about Yono-family apps: what the term means, SBI YONO, and how to tell look-alike apps apart.
+- [How to identify an official Yono game app](https://indyonogame.com/guides/how-to-identify-official-yono-game-apps/): How to check a Yono-family app’s website address, icon, Android package name and version against its identity record.
+- [What is a Yono game?](https://indyonogame.com/guides/what-is-yono-game/): What “Yono game” means, what the apps have in common, and how to tell look-alike Yono-family apps apart. Not SBI YONO.
+- [Who makes Yono games?](https://indyonogame.com/guides/who-makes-yono-games/): What is publicly known about who runs Yono-family apps, what is not verified, and why look-alike design does not prove a shared owner.
+- [Yono games are not SBI YONO](https://indyonogame.com/guides/yono-game-vs-sbi-yono/): Why the word “Yono” refers both to SBI’s banking app and to an unrelated family of game apps, and how to tell which one you mean.
+- [Yono games on iPhone, PC and Android](https://indyonogame.com/guides/yono-game-device-compatibility/): Which devices Yono-family apps were observed on: Android versions declared in their app files, and what is not confirmed for iPhone and PC.
+
+## App identity records
+
+- [101Z app: identity record](https://indyonogame.com/games/101z/): 101Z identity record: official site 101z.com and Android package com.lol.seize.games, observed 11 Dec 2026. Version 1.2.0.
+- [123 Rummy app: identity record](https://indyonogame.com/games/123-rummy/): 123 Rummy identity record: official site 123rummy.com and Android package com.rummy.games.ott, observed 11 Dec 2026. Version 1.0.1.
+- [567 Slots app: identity record](https://indyonogame.com/games/567-slots/): 567 Slots identity record: official site 567slots.com and Android package com.fss.slots.pop, observed 11 Dec 2026. Version 1.2.1.
+- [789 Jackpots app: identity record](https://indyonogame.com/games/789-jackpots/): 789 Jackpots identity record: official site 789jackpots.com and Android package com.sen.jackpots.slots, observed 11 Dec 2026. Version 1.1.8.
+- [ABC Rummy app: identity record](https://indyonogame.com/games/abc-rummy/): ABC Rummy identity record: official site abcrummy.com and Android package com.uurmy.free.game, observed 11 Dec 2026. Version 1.1.5.
+- [Bingo 101 app: identity record](https://indyonogame.com/games/bingo-101/): Bingo 101 identity record: official site bingo101.com and Android package com.bingo.slots.game, observed 11 Dec 2026. Version 1.2.1.
+- [Boss Rummy app: identity record](https://indyonogame.com/games/boss-rummy/): Boss Rummy identity record: official site bossrummy.com and Android package com.boss.rummy.games, observed 11 Dec 2026. Version 1.0.9.
+- [Cash Rummy app: identity record](https://indyonogame.com/games/cash-rummy/): Cash Rummy identity record: official site cashrummy.com and Android package com.cash.rmy.offcial, observed 11 Dec 2026. Version 1.0.1.
+- [Club INR app: identity record](https://indyonogame.com/games/club-inr/): Club INR identity record: official site clubinr.com and Android package com.club.inr.games, observed 11 Dec 2026. Version 1.1.2.
+- [Game Rummy app: identity record](https://indyonogame.com/games/game-rummy/): Game Rummy identity record: official site gamerummy.com and Android package com.playrmy.games.fun, observed 11 Dec 2026. Version 1.1.3.
+- [Gogo Rummy app: identity record](https://indyonogame.com/games/gogo-rummy/): Gogo Rummy identity record: official site gogorummy.com and Android package com.icic.games.offic, observed 11 Dec 2026. Version 1.2.1.
+- [Hi Rummy app: identity record](https://indyonogame.com/games/hi-rummy/): Hi Rummy identity record: official site hirummy.com and Android package com.hi.rummy.games, observed 11 Dec 2026. Version 1.1.4.
+- [Hindi 777 app: identity record](https://indyonogame.com/games/hindi-777/): Hindi 777 identity record: official site hindi777.com and Android package com.hidi.games.sss, observed 11 Dec 2026. Version 1.1.3.
+- [Ind Club app: identity record](https://indyonogame.com/games/ind-club/): Ind Club: identity record on hold. What was observed at indclub.com on 11 Dec 2026 and what is not confirmed. No app details published.
+- [Ind Rummy app: identity record](https://indyonogame.com/games/ind-rummy/): Ind Rummy identity record: official site indrummy.com and Android package com.ind.rummy.xgame, observed 11 Dec 2026. Version 1.1.8.
+- [Ind Slots app: identity record](https://indyonogame.com/games/ind-slots/): Ind Slots identity record: official site indslots.com and Android package com.ind.slots.games, observed 11 Dec 2026. Version 1.1.9.
+- [INR Rummy app: identity record](https://indyonogame.com/games/inr-rummy/): INR Rummy identity record: official site inrrummy.com and Android package com.inr.rummy.funs, observed 11 Dec 2026. Version 1.0.9.
+- [Jaiho 777 app: identity record](https://indyonogame.com/games/jaiho-777/): Jaiho 777 identity record: official site jaiho777.com and Android package com.jaiho.sev.games, observed 11 Dec 2026. Version 1.1.6.
+- [Jaiho 91 app: identity record](https://indyonogame.com/games/jaiho-91/): Jaiho 91 identity record: official site jaiho91.com and Android package com.jaiho.no.games, observed 11 Dec 2026. Version 1.0.7.
+- [Jaiho Arcade app: identity record](https://indyonogame.com/games/jaiho-arcade/): Jaiho Arcade identity record: official site jaihoarcade.com and Android package com.jaiho.fun.games, observed 11 Dec 2026. Version 1.1.7.
+- [Jaiho Rummy app: identity record](https://indyonogame.com/games/jaiho-rummy/): Jaiho Rummy: partly observed identity record. The site jaihorummy.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
+- [Jaiho Slots app: identity record](https://indyonogame.com/games/jaiho-slots/): Jaiho Slots identity record: official site jaihoslot.com and Android package com.joyh.slots.games, observed 11 Dec 2026. Version 1.1.6.
+- [Jaiho Spin app: identity record](https://indyonogame.com/games/jaiho-spin/): Jaiho Spin: partly observed identity record. The site jaihospin.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
+- [Jaiho Win app: identity record](https://indyonogame.com/games/jaiho-win/): Jaiho Win identity record: official site jaihowin.com and Android package com.jaihow.games.vic, observed 11 Dec 2026. Version 1.1.4.
+- [Jeet Spin app: identity record](https://indyonogame.com/games/jeet-spin/): Jeet Spin identity record: official site jeetspin.com and Android package com.jeetsp.game.joys, observed 11 Dec 2026. Version 1.0.2.
+- [Joy Rummy app: identity record](https://indyonogame.com/games/joy-rummy/): Joy Rummy identity record: official site joyrummy.com and Android package com.joy.rummy.games, observed 11 Dec 2026. Version 1.0.9.
+- [Love Rummy app: identity record](https://indyonogame.com/games/love-rummy/): Love Rummy identity record: official site loverummy.com and Android package com.lov.ruy.games, observed 11 Dec 2026. Version 1.1.5.
+- [Maha Games app: identity record](https://indyonogame.com/games/maha-games/): Maha Games: partly observed identity record. The site mahagames.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
+- [Max Rummy app: identity record](https://indyonogame.com/games/max-rummy/): Max Rummy identity record: official site maxrummy.com and Android package com.maxfun.rmy.games, observed 11 Dec 2026. Version 1.0.5.
+- [MBM Bet app: identity record](https://indyonogame.com/games/mbm-bet/): MBM Bet identity record: official site mbmbet.com and Android package com.mbm.game.ag, observed 11 Dec 2026. Version 1.2.9.
+- [Money Rummy app: identity record](https://indyonogame.com/games/money-rummy/): Money Rummy identity record: official site moneyrummy.com and Android package com.mon.rum.games, observed 11 Dec 2026. Version 1.0.3.
+- [Neta VIP app: identity record](https://indyonogame.com/games/neta-vip/): Neta VIP identity record: official site netavip.in and Android package com.netavip.slots.game, observed 11 Dec 2026. Version 1.1.5.
+- [OK Rummy app: identity record](https://indyonogame.com/games/ok-rummy/): OK Rummy identity record: official site okrummy.com and Android package com.okey.rmy.games, observed 11 Dec 2026. Version 1.1.3.
+- [Rumble Rummy app: identity record](https://indyonogame.com/games/rumble-rummy/): Rumble Rummy identity record: official site rumblerummy.com and Android package com.rumble.rmy.games, observed 11 Dec 2026. Version 1.1.3.
+- [Rummy 77 app: identity record](https://indyonogame.com/games/rummy-77/): Rummy 77 identity record: official site rummy77.com and Android package com.rummyss.games.joy, observed 11 Dec 2026. Version 1.1.1.
+- [Rummy 888 app: identity record](https://indyonogame.com/games/rummy-888/): Rummy 888 identity record: official site rummy888.com and Android package com.rummy.eee.funs, observed 11 Dec 2026. Version 1.1.1.
+- [Rummy 91 app: identity record](https://indyonogame.com/games/rummy-91/): Rummy 91 identity record: official site rummy91.in and Android package com.rmyno.free.games, observed 11 Dec 2026. Version 1.1.7.
+- [Rummy Ludo app: identity record](https://indyonogame.com/games/rummy-ludo/): Rummy Ludo identity record: official site rummyludo.com and Android package com.rummy.ludo.games, observed 11 Dec 2026. Version 1.1.2.
+- [Rush Gala app: identity record](https://indyonogame.com/games/rush-gala/): Rush Gala identity record: official site rushgala.com and Android package com.rush.gala.games, observed 11 Dec 2026. Version 1.0.1.
+- [Saga Slots app: identity record](https://indyonogame.com/games/saga-slots/): Saga Slots identity record: official site sagaslots.com and Android package com.joysaga.slots.games, observed 11 Dec 2026. Version 1.1.5.
+- [Share Slots app: identity record](https://indyonogame.com/games/share-slots/): Share Slots: identity record on hold. What was observed at shareslots.vip on 11 Dec 2026 and what is not confirmed. No app details published.
+- [Slots Spin app: identity record](https://indyonogame.com/games/slots-spin/): Slots Spin identity record: official site slotsspin.com and Android package com.slots.spins.fun, observed 11 Dec 2026. Version 1.1.5.
+- [Slots Winner app: identity record](https://indyonogame.com/games/slots-winner/): Slots Winner identity record: official site slotswinner.com and Android package com.slot.winner.games, observed 11 Dec 2026. Version 1.2.0.
+- [Spin 101 app: identity record](https://indyonogame.com/games/spin-101/): Spin 101 identity record: official site spin101.com and Android package com.spin.sozo.games, observed 11 Dec 2026. Version 1.1.9.
+- [Spin 777 app: identity record](https://indyonogame.com/games/spin-777/): Spin 777: identity record on hold. What was observed at spin777.in on 11 Dec 2026 and what is not confirmed. No app details published.
+- [Spin Crush app: identity record](https://indyonogame.com/games/spin-crush/): Spin Crush identity record: official site spincrush.com and Android package com.spin.crush.xgame, observed 11 Dec 2026. Version 1.2.1.
+- [Spin Dost app: identity record](https://indyonogame.com/games/spin-dost/): Spin Dost: partly observed identity record. The site spindost.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
+- [Spin Gold app: identity record](https://indyonogame.com/games/spin-gold/): Spin Gold identity record: official site spingold.com and Android package com.spin.glg.games, observed 11 Dec 2026. Version 1.2.0.
+- [Spin Rummy app: identity record](https://indyonogame.com/games/spin-rummy/): Spin Rummy identity record: official site spinrummy.com and Android package com.spin.games.rmy, observed 11 Dec 2026. Version 1.0.2.
+- [Spin Winner app: identity record](https://indyonogame.com/games/spin-winner/): Spin Winner: identity record on hold. What was observed at spinwinner.com on 11 Dec 2026 and what is not confirmed. No app details published.
+- [Top Rummy app: identity record](https://indyonogame.com/games/top-rummy/): Top Rummy: partly observed identity record. The site toprummy.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
+- [VIP Rummy app: identity record](https://indyonogame.com/games/vip-rummy/): VIP Rummy identity record: official site viprummy.com and Android package com.vip.rmy.jgame, observed 11 Dec 2026. Version 1.0.2.
+- [Win Rummy app: identity record](https://indyonogame.com/games/win-rummy/): Win Rummy identity record: official site winrummy.com and Android package com.winrmy.joy.games, observed 11 Dec 2026. Version 1.0.4.
+- [Yes Spin app: identity record](https://indyonogame.com/games/yes-spin/): Yes Spin: partly observed identity record. The site yesspin.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
+- [Yono 777 app: identity record](https://indyonogame.com/games/yono-777/): Yono 777 identity record: official site yono777.com and Android package com.yono.ssseven.game, observed 11 Dec 2026. Version 1.3.1.
+- [Yono Arcade app: identity record](https://indyonogame.com/games/yono-arcade/): Yono Arcade identity record: official site yonoarcade.com and Android package com.arcade.games.yo, observed 11 Dec 2026. Version 1.2.0.
+- [Yono Games (app) app: identity record](https://indyonogame.com/games/yono-games-app/): Yono Games (app) identity record: official site yonogames.com and Android package com.idle.game.af, observed 11 Dec 2026. Version 2.3.3.
+- [Yono Rummy app: identity record](https://indyonogame.com/games/yono-rummy/): Yono Rummy identity record: official site yonorummy.com and Android package com.tppart.games.yo, observed 11 Dec 2026. Version 2.3.1.
+- [Yono Slots app: identity record](https://indyonogame.com/games/yono-slots/): Yono Slots: partly observed identity record. The site yonoslots.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
+- [Yono VIP app: identity record](https://indyonogame.com/games/yono-vip/): Yono VIP identity record: official site yonovip.com and Android package com.vips.games.yy, observed 11 Dec 2026. Version 1.2.0.
+
+## About and policies
+
+- [About IndYonoGame](https://indyonogame.com/about/): IndYonoGame is an independent information directory of Yono-family Android apps that helps people tell look-alike apps apart.
+- [Contact IndYonoGame](https://indyonogame.com/contact/): How to send IndYonoGame a correction, a missing app or a question about a Yono-family app record.
+- [How IndYonoGame researches and checks apps](https://indyonogame.com/editorial-policy/): How IndYonoGame checks the identity of Yono-family apps, what its status labels mean, and what it never assesses.
+- [IndYonoGame and affiliate links](https://indyonogame.com/affiliate-disclosure/): IndYonoGame does not currently show affiliate or referral links. How any future links would be labelled.
+- [Responsible gaming on IndYonoGame](https://indyonogame.com/responsible-gaming/): IndYonoGame describes apps and does not encourage anyone to play or spend money. Simple steps to keep gaming in control.
