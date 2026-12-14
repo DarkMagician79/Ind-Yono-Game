@@ -19,10 +19,11 @@
 
 ## Guides
 
-- [Explainers and guides](https://indyonogame.com/guides/): Short, sourced explainers about Yono-family apps: what the term means, SBI YONO, and how to tell look-alike apps apart.
+- [Explainers and guides](https://indyonogame.com/guides/): Short, sourced explainers about Yono-family apps: what the term means, SBI YONO, app versions, and how to tell look-alike apps apart.
 - [How to identify an official Yono game app](https://indyonogame.com/guides/how-to-identify-official-yono-game-apps/): How to check a Yono-family app’s website address, icon, Android package name and version against its identity record.
 - [What is a Yono game?](https://indyonogame.com/guides/what-is-yono-game/): What “Yono game” means, what the apps have in common, and how to tell look-alike Yono-family apps apart. Not SBI YONO.
 - [Who makes Yono games?](https://indyonogame.com/guides/who-makes-yono-games/): What is publicly known about who runs Yono-family apps, what is not verified, and why look-alike design does not prove a shared owner.
+- [Yono game latest version list](https://indyonogame.com/guides/yono-game-latest-version-list/): See the version number and file date we recorded for each Yono game app, and learn how to tell whether the copy on your phone is old or new.
 - [Yono games are not SBI YONO](https://indyonogame.com/guides/yono-game-vs-sbi-yono/): Why the word “Yono” refers both to SBI’s banking app and to an unrelated family of game apps, and how to tell which one you mean.
 - [Yono games on iPhone, PC and Android](https://indyonogame.com/guides/yono-game-device-compatibility/): Which devices Yono-family apps were observed on: Android versions declared in their app files, and what is not confirmed for iPhone and PC.
 

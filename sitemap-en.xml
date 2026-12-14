@@ -446,7 +446,7 @@
   </url>
   <url>
     <loc>https://indyonogame.com/guides/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://indyonogame.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://indyonogame.com/guides/"/>
   </url>
@@ -473,6 +473,12 @@
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://indyonogame.com/guides/yono-game-device-compatibility/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://indyonogame.com/guides/yono-game-device-compatibility/"/>
+  </url>
+  <url>
+    <loc>https://indyonogame.com/guides/yono-game-latest-version-list/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://indyonogame.com/guides/yono-game-latest-version-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://indyonogame.com/guides/yono-game-latest-version-list/"/>
   </url>
   <url>
     <loc>https://indyonogame.com/guides/yono-game-vs-sbi-yono/</loc>
