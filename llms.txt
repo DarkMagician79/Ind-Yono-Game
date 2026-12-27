@@ -4,7 +4,7 @@
 
 ## Directory
 
-- [All Yono Games List (A–Z)](https://indyonogame.com/all-yono-games/): All 60 Yono-family apps from A to Z, with category and identity status. Filter by name, other name or category. Not a ranking.
+- [All Yono Games: Complete List (A–Z)](https://indyonogame.com/all-yono-games/): The complete list of all 60 Yono-family apps from A to Z, with category and identity status. Filter by name, other name or category. Not a ranking.
 - [Arcade-branded Yono apps](https://indyonogame.com/category/arcade/): 2 Yono-family apps whose name or icon is arcade-branded, with identity status for each. The brand name does not limit what an app contains.
 - [Bingo-branded Yono apps](https://indyonogame.com/category/bingo/): 1 Yono-family apps whose name or icon is bingo-branded, with identity status for each. The brand name does not limit what an app contains.
 - [Compare app identities](https://indyonogame.com/compare/): Put two look-alike Yono-family apps side by side and see which observed identity facts differ.
