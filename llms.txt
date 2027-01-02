@@ -47,7 +47,7 @@
 - [Ind Slots app: identity record](https://indyonogame.com/games/ind-slots/): Ind Slots identity record: official site indslots.com and Android package com.ind.slots.games, observed 11 Dec 2026. Version 1.1.9.
 - [INR Rummy app: identity record](https://indyonogame.com/games/inr-rummy/): INR Rummy identity record: official site inrrummy.com and Android package com.inr.rummy.funs, observed 11 Dec 2026. Version 1.0.9.
 - [Jaiho 777 app: identity record](https://indyonogame.com/games/jaiho-777/): Jaiho 777 identity record: official site jaiho777.com and Android package com.jaiho.sev.games, observed 11 Dec 2026. Version 1.1.6.
-- [Jaiho 91 app: identity record](https://indyonogame.com/games/jaiho-91/): Jaiho 91 identity record: official site jaiho91.com and Android package com.jaiho.no.games, observed 11 Dec 2026. Version 1.0.7.
+- [Jaiho 91 app: identity record](https://indyonogame.com/games/jaiho-91/): Jaiho 91 at jaiho91.com and jaiho91.in: the ten games its sites name, the app version seen on 11 Dec 2026, and how it differs from six other Jaiho apps.
 - [Jaiho Arcade app: identity record](https://indyonogame.com/games/jaiho-arcade/): Jaiho Arcade identity record: official site jaihoarcade.com and Android package com.jaiho.fun.games, observed 11 Dec 2026. Version 1.1.7.
 - [Jaiho Rummy app: identity record](https://indyonogame.com/games/jaiho-rummy/): Jaiho Rummy: partly observed identity record. The site jaihorummy.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
 - [Jaiho Slots app: identity record](https://indyonogame.com/games/jaiho-slots/): Jaiho Slots identity record: official site jaihoslot.com and Android package com.joyh.slots.games, observed 11 Dec 2026. Version 1.1.6.
