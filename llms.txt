@@ -73,7 +73,7 @@
 - [Slots Spin app: identity record](https://indyonogame.com/games/slots-spin/): Slots Spin identity record: official site slotsspin.com and Android package com.slots.spins.fun, observed 11 Dec 2026. Version 1.1.5.
 - [Slots Winner app: identity record](https://indyonogame.com/games/slots-winner/): Slots Winner identity record: official site slotswinner.com and Android package com.slot.winner.games, observed 11 Dec 2026. Version 1.2.0.
 - [Spin 101 app: identity record](https://indyonogame.com/games/spin-101/): Spin 101 identity record: official site spin101.com and Android package com.spin.sozo.games, observed 11 Dec 2026. Version 1.1.9.
-- [Spin 777 app: identity record](https://indyonogame.com/games/spin-777/): Spin 777: identity record on hold. What was observed at spin777.in on 11 Dec 2026 and what is not confirmed. No app details published.
+- [Spin 777 app: identity record](https://indyonogame.com/games/spin-777/): Spin 777 at spin777.in: 38 game titles named on its site, where the address leads, and whether it is Yono 777. Read on 1 Jan 2027.
 - [Spin Crush app: identity record](https://indyonogame.com/games/spin-crush/): Spin Crush identity record: official site spincrush.com and Android package com.spin.crush.xgame, observed 11 Dec 2026. Version 1.2.1.
 - [Spin Dost app: identity record](https://indyonogame.com/games/spin-dost/): Spin Dost: partly observed identity record. The site spindost.com was seen on 11 Dec 2026; app-file details are withheld until it is re-checked.
 - [Spin Gold app: identity record](https://indyonogame.com/games/spin-gold/): Spin Gold identity record: official site spingold.com and Android package com.spin.glg.games, observed 11 Dec 2026. Version 1.2.0.
