@@ -32,7 +32,7 @@
 - [101Z app: identity record](https://indyonogame.com/games/101z/): 101Z identity record: official site 101z.com and Android package com.lol.seize.games, observed 11 Dec 2026. Version 1.2.0.
 - [123 Rummy app: identity record](https://indyonogame.com/games/123-rummy/): 123 Rummy identity record: official site 123rummy.com and Android package com.rummy.games.ott, observed 11 Dec 2026. Version 1.0.1.
 - [567 Slots app: identity record](https://indyonogame.com/games/567-slots/): 567 Slots identity record: official site 567slots.com and Android package com.fss.slots.pop, observed 11 Dec 2026. Version 1.2.1.
-- [789 Jackpots app: identity record](https://indyonogame.com/games/789-jackpots/): 789 Jackpots identity record: official site 789jackpots.com and Android package com.sen.jackpots.slots, observed 11 Dec 2026. Version 1.1.8.
+- [789 Jackpots app: identity record](https://indyonogame.com/games/789-jackpots/): 789 Jackpots at 789jackpots.com: the ten games its site names, the app version seen on 11 Dec 2026, and why 789jackpots.info is not the same site.
 - [ABC Rummy app: identity record](https://indyonogame.com/games/abc-rummy/): ABC Rummy identity record: official site abcrummy.com and Android package com.uurmy.free.game, observed 11 Dec 2026. Version 1.1.5.
 - [Bingo 101 app: identity record](https://indyonogame.com/games/bingo-101/): Bingo 101 identity record: official site bingo101.com and Android package com.bingo.slots.game, observed 11 Dec 2026. Version 1.2.1.
 - [Boss Rummy app: identity record](https://indyonogame.com/games/boss-rummy/): Boss Rummy identity record: official site bossrummy.com and Android package com.boss.rummy.games, observed 11 Dec 2026. Version 1.0.9.
